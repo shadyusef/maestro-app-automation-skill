@@ -5,6 +5,9 @@ module at a time, with an HTML report and bug files with evidence.
 
 **The process:** Explore, Plan, Approve, Build, Run. Claude asks before it builds and asks again before it runs any test.
 
+## How it works
+![How the skill works: Claude asks about the app, explores it by hand and agrees the bugs and module order with you. For each module it plans, waits for your approval, builds, waits for your approval to run, then reports. It finishes with end-to-end, smoke and regression suites.](docs/how-it-works.png)
+
 ## What you get
 - A project layout with all test data, locators and settings in JSON files
 - Scripts to build the data, run a suite and create the HTML report (included inside the skill file)
